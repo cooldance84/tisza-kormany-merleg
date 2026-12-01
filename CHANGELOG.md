@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-01 – napi ellenőrzés: kihirdetett adó- és nyugdíjtörvények, kisnyugdíj-rendelet, lex Kubatov az AB előtt
+
+Státuszváltozás nincs. A november 24-én elfogadott törvények közül tízet november 30-án kihirdettek (Magyar Közlöny 183. szám); hatályba 2026. december 31-én (vagyonadó), illetve főként 2027. január 1-jén lépnek, ezért a 🟦 tételek a módszertan szerint 🟦 maradnak.
+
+- **30. Családi pótlék** – 2026. évi LXXVII. törvény, 2027. január 1-jétől; új forrás: NJT, Magyar Közlöny.
+- **31. SZJA / alacsony keresetűek** – 2026. évi LXXVII. törvény. A kihirdetett szöveg az adójóváírás kifutását a minimálbér kétszereséhez köti, fix forintösszeget nem rögzít; a 680/694 ezer Ft-os eltérés a 2027-es minimálbértől függ.
+- **32. Kisnyugdíjak** – 2026. évi LXXVIII. törvény; megjelent a 614/2026. (XI. 30.) Korm. rendelet a folyósított alacsony nyugdíjak sávos emeléséről (108 ezer Ft-ig 120 ezer Ft-ra, 108–125 ezer Ft között +12 ezer Ft, sávosan 146 ezer Ft-ig), 2027. január 1-jétől.
+- **35. Rokkantsági és rehabilitációs ellátás** – 2026. évi LXXVIII. törvény és 614/2026. Korm. rendelet: a folyósított ellátások +10%, a 108 ezer Ft alatti rokkantsági ellátás 120 ezer Ft-ra.
+- **36. Árvaellátás** – 2026. évi LXXVIII. törvény (minimum 60 000 Ft); a rendelet a folyósított árvaellátásokat is 60 ezer Ft-ra emeli.
+- **40. Vagyonadó** – az államfő fenntartásai jelzése mellett aláírta; 2026. évi LXXV. törvény, hatályos 2026. december 31-től. Pontosítás a kihirdetett szöveg alapján: az **adóalap** (az 1 milliárd Ft feletti nettó vagyon) **99 milliárd Ft-ig** 1%, felette 1,5% (a korábbi szöveg „adóalap 100 milliárd Ft-ig” volt; 100 milliárd a nettó vagyonra értendő).
+- **41. KATA** – 2026. évi LXXVI. törvény, főbb rendelkezései 2027. január 1-jétől.
+- **42. Anyák SZJA-mentessége** – 2026. évi LXXVII. törvény; a kihirdetett szöveg megerősíti a 40. életév szerinti korlátot és a havi 1 millió Ft-os felső határt. ⚠️ marad.
+- **46. Időskorúak járadéka** – 2026. évi LXXVIII. törvény, 2027. január 1-jétől.
+- **48. Sport és politika összeférhetetlensége** – Baka András november 30-án nem írta alá, előzetes normakontrollra az Alkotmánybírósághoz küldte (egyesülési jog, visszaható hatály). ↗️ marad.
 ## 2026-11-27 – napi ellenőrzés: vagyonosodási törvény kihirdetése, Hankó-ügy
 
 Státuszváltozás nincs.
