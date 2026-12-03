@@ -1,5 +1,51 @@
 # Changelog
 
+## 2026-12-03 – kormany.hu és Magyar Közlöny (178–185. szám) átnézése: két új tétel
+
+56 → **58 tétel**. A Magyar Közlöny november 24. utáni számaiban 11 törvény jelent meg (2026. évi LXXIV–LXXXIV.); közülük a programvállaláshoz kötődőket (LXXIV–LXXVIII.) a mérleg már követi. A többi hat (vállalati adózás, egyéb adótörvények – köztük a reklámadó –, mezőgazdasági kockázatkezelés, az árrésstop kivezetése, a gazdasági és az agrárkamarai törvény) témájához a programban nincs vállalás, ezért nem kerültek be.
+
+Új tételek (programvállaláshoz kötődő kormányhatározatok alapján):
+- **57. Állatvédelem** (↗️) – 1391/2026. (XI. 26.) Korm. határozat: 2,1 milliárd Ft-os országos támogatási program az állatvédelmi civil ellátórendszernek; programidézet: „Állatvédelmi alapot hozunk létre a civil szervezetek kiemelt támogatására.” Az 516–518/2026. Korm. rendeletek csak elnevezéseket igazítanak, ezért nem számítanak előrelépésnek.
+- **58. Rezsicsökkentés** (↗️) – 1401/2026. (XII. 2.) Korm. határozat: mintegy 281 milliárd Ft a rezsivédelem IV. negyedévi és a januári rezsistop ellentételezésére; programidézet: „Megtartjuk és szociális alapon kiterjesztjük a rezsicsökkentést.” A szociális alapú kiterjesztés még nem látszik.
+
+Bővített tételek (státuszváltozás nélkül):
+- **3. Gyanús kifizetések** – feljelentések a Magyar Posta átvilágítása (a kormány szerint több mint 34 Mrd Ft), az RRF-es egészségügyi közbeszerzések és a volt agrárminiszter megbízottjai ügyében (kormany.hu, nov. 27., dec. 1.);
+- **21. Oktatás** – benyújtott oktatási törvénycsomag, általános vita december 2-án;
+- **23. Rendvédelem** – 1390/2026. (XI. 26.) Korm. határozat: 17,29 Mrd Ft többletforrás a rendvédelmi szervek működésére;
+- **31. SZJA** – a kormány november 27-i közleménye szerint az adójóváírás a havi 694 ezer Ft alatt keresőknek jár.
+
+Státuszok: ✅ 8, ↗️ 17 (+2), 🔄 8, 🟦 16, ⏳ 5, ⚠️ 4, ❌ 0.
+
+## 2026-12-03 – napi ellenőrzés: Alkotmánybírósági döntés az állami vagyonról szóló törvényről, kormányülés-összefoglalók
+
+Státuszváltozás nincs.
+
+- **2. KEKVA-k és kiszervezett állami vagyon** – az Alkotmánybíróság december 3-án (I/2909/2026., különvélemény nélkül) az állami vagyon és az állami hátterű finanszírozás védelméről szóló, november 3-án elfogadott törvény több rendelkezését alaptörvény-ellenesnek mondta ki: a zártkörű alapok kezelőjének 60%-os befektetői döntéssel való leváltását (felkészülési idő és költségkompenzáció nélkül), illetve a vételi ajánlattételi kötelezettség alóli mentesülést azoknál az alapoknál, amelyekben az állam nem többségi tulajdonos. A célt közérdekűnek tartotta. A törvény nem hirdethető ki, az Országgyűlésnek újra kell tárgyalnia. Új forrás: AB-közlemény, Index, Infostart. ↗️ marad: a KEKVA-vagyon visszavétele már korábban megtörtént, ez a törvény annak kiterjesztése.
+- **10. Magántőkealapok** – ugyanez a döntés, hivatkozással a 2. tételre; a már kihirdetett 2026. évi LXVIII. törvényt nem érinti. ↗️ marad.
+- **51. Kormányülések nyilvánossága** – helyesbítés: a korábbi szöveg szerint a kormányülési összefoglalók november 24-ig nem jelentek meg. Valójában a kormány szeptember 30-án a 2010-es, október 30-án a 2011-es ülések összefoglalóit közzétette a kormany.hu-n; későbbi évekéi még nem jelentek meg. Új forrás: kormany.hu (2 oldal), Index. 🔄 marad.
+
+## 2026-12-01 – napi ellenőrzés: kihirdetett adó- és nyugdíjtörvények, kisnyugdíj-rendelet, lex Kubatov az AB előtt
+
+Státuszváltozás nincs. A november 24-én elfogadott törvények közül tízet november 30-án kihirdettek (Magyar Közlöny 183. szám); hatályba 2026. december 31-én (vagyonadó), illetve főként 2027. január 1-jén lépnek, ezért a 🟦 tételek a módszertan szerint 🟦 maradnak.
+
+- **30. Családi pótlék** – 2026. évi LXXVII. törvény, 2027. január 1-jétől; új forrás: NJT, Magyar Közlöny.
+- **31. SZJA / alacsony keresetűek** – 2026. évi LXXVII. törvény. A kihirdetett szöveg az adójóváírás kifutását a minimálbér kétszereséhez köti, fix forintösszeget nem rögzít; a 680/694 ezer Ft-os eltérés a 2027-es minimálbértől függ.
+- **32. Kisnyugdíjak** – 2026. évi LXXVIII. törvény; megjelent a 614/2026. (XI. 30.) Korm. rendelet a folyósított alacsony nyugdíjak sávos emeléséről (108 ezer Ft-ig 120 ezer Ft-ra, 108–125 ezer Ft között +12 ezer Ft, sávosan 146 ezer Ft-ig), 2027. január 1-jétől.
+- **35. Rokkantsági és rehabilitációs ellátás** – 2026. évi LXXVIII. törvény és 614/2026. Korm. rendelet: a folyósított ellátások +10%, a 108 ezer Ft alatti rokkantsági ellátás 120 ezer Ft-ra.
+- **36. Árvaellátás** – 2026. évi LXXVIII. törvény (minimum 60 000 Ft); a rendelet a folyósított árvaellátásokat is 60 ezer Ft-ra emeli.
+- **40. Vagyonadó** – az államfő fenntartásai jelzése mellett aláírta; 2026. évi LXXV. törvény, hatályos 2026. december 31-től. Pontosítás a kihirdetett szöveg alapján: az **adóalap** (az 1 milliárd Ft feletti nettó vagyon) **99 milliárd Ft-ig** 1%, felette 1,5% (a korábbi szöveg „adóalap 100 milliárd Ft-ig” volt; 100 milliárd a nettó vagyonra értendő).
+- **41. KATA** – 2026. évi LXXVI. törvény, főbb rendelkezései 2027. január 1-jétől.
+- **42. Anyák SZJA-mentessége** – 2026. évi LXXVII. törvény; a kihirdetett szöveg megerősíti a 40. életév szerinti korlátot és a havi 1 millió Ft-os felső határt. ⚠️ marad.
+- **46. Időskorúak járadéka** – 2026. évi LXXVIII. törvény, 2027. január 1-jétől.
+- **48. Sport és politika összeférhetetlensége** – Baka András november 30-án nem írta alá, előzetes normakontrollra az Alkotmánybírósághoz küldte (egyesülési jog, visszaható hatály). ↗️ marad.
+
+## 2026-11-27 – napi ellenőrzés: vagyonosodási törvény kihirdetése, Hankó-ügy
+
+Státuszváltozás nincs.
+
+- **9. Vagyonnyilatkozatok** – a november 24-én újra megszavazott vagyonosodási törvényt 2026. évi LXXIV. törvényként november 25-én kihirdették (Magyar Közlöny 180. szám); november 26-án hatályba lépett, a nem nyilvános vagyonnyilatkozatok megismeréséről szóló 4. § december 1-jén. Új forrás: NJT és Magyar Közlöny. ↗️ marad: a NAV-vizsgálatok még nem indultak el, eredmény nincs.
+- **11. Elszámoltatás** – a Kecskeméti Törvényszék november 11-én másodfokon elutasította Hankó Balázs és Varga-Bajusz Veronika fellebbezését, letartóztatásuk februárig tart; vádemelés nincs. ⚠️ marad.
+
 ## 2026-11-24 – CONTRIBUTING.md frissítése
 
 Az „Adatmódosítás pull requestben” lépései igazodnak a jelenlegi szabályokhoz és ellenőrzésekhez: a darabszámokat a README státusztáblájában is frissíteni kell; a `Vállalt határidő` kötelező és csak programbeli határidő lehet; minden módosításhoz CHANGELOG-bejegyzés kell; a színezést és a rögzítést a `sync_xlsx.ps1` intézi; a validátor által ellenőrzött elemek felsorolva.
