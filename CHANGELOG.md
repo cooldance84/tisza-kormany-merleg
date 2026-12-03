@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-03 – napi ellenőrzés: Alkotmánybírósági döntés az állami vagyonról szóló törvényről, kormányülés-összefoglalók
+
+Státuszváltozás nincs.
+
+- **2. KEKVA-k és kiszervezett állami vagyon** – az Alkotmánybíróság december 3-án (I/2909/2026., különvélemény nélkül) az állami vagyon és az állami hátterű finanszírozás védelméről szóló, november 3-án elfogadott törvény több rendelkezését alaptörvény-ellenesnek mondta ki: a zártkörű alapok kezelőjének 60%-os befektetői döntéssel való leváltását (felkészülési idő és költségkompenzáció nélkül), illetve a vételi ajánlattételi kötelezettség alóli mentesülést azoknál az alapoknál, amelyekben az állam nem többségi tulajdonos. A célt közérdekűnek tartotta. A törvény nem hirdethető ki, az Országgyűlésnek újra kell tárgyalnia. Új forrás: AB-közlemény, Index, Infostart. ↗️ marad: a KEKVA-vagyon visszavétele már korábban megtörtént, ez a törvény annak kiterjesztése.
+- **10. Magántőkealapok** – ugyanez a döntés, hivatkozással a 2. tételre; a már kihirdetett 2026. évi LXVIII. törvényt nem érinti. ↗️ marad.
+- **51. Kormányülések nyilvánossága** – helyesbítés: a korábbi szöveg szerint a kormányülési összefoglalók november 24-ig nem jelentek meg. Valójában a kormány szeptember 30-án a 2010-es, október 30-án a 2011-es ülések összefoglalóit közzétette a kormany.hu-n; későbbi évekéi még nem jelentek meg. Új forrás: kormany.hu (2 oldal), Index. 🔄 marad.
+
 ## 2026-12-01 – napi ellenőrzés: kihirdetett adó- és nyugdíjtörvények, kisnyugdíj-rendelet, lex Kubatov az AB előtt
 
 Státuszváltozás nincs. A november 24-én elfogadott törvények közül tízet november 30-án kihirdettek (Magyar Közlöny 183. szám); hatályba 2026. december 31-én (vagyonadó), illetve főként 2027. január 1-jén lépnek, ezért a 🟦 tételek a módszertan szerint 🟦 maradnak.
@@ -14,6 +22,7 @@ Státuszváltozás nincs. A november 24-én elfogadott törvények közül tíze
 - **42. Anyák SZJA-mentessége** – 2026. évi LXXVII. törvény; a kihirdetett szöveg megerősíti a 40. életév szerinti korlátot és a havi 1 millió Ft-os felső határt. ⚠️ marad.
 - **46. Időskorúak járadéka** – 2026. évi LXXVIII. törvény, 2027. január 1-jétől.
 - **48. Sport és politika összeférhetetlensége** – Baka András november 30-án nem írta alá, előzetes normakontrollra az Alkotmánybírósághoz küldte (egyesülési jog, visszaható hatály). ↗️ marad.
+
 ## 2026-11-27 – napi ellenőrzés: vagyonosodási törvény kihirdetése, Hankó-ügy
 
 Státuszváltozás nincs.
