@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-03 – kormany.hu és Magyar Közlöny (178–185. szám) átnézése: két új tétel
+
+56 → **58 tétel**. A Magyar Közlöny november 24. utáni számaiban 11 törvény jelent meg (2026. évi LXXIV–LXXXIV.); közülük a programvállaláshoz kötődőket (LXXIV–LXXVIII.) a mérleg már követi. A többi hat (vállalati adózás, egyéb adótörvények – köztük a reklámadó –, mezőgazdasági kockázatkezelés, az árrésstop kivezetése, a gazdasági és az agrárkamarai törvény) témájához a programban nincs vállalás, ezért nem kerültek be.
+
+Új tételek (programvállaláshoz kötődő kormányhatározatok alapján):
+- **57. Állatvédelem** (↗️) – 1391/2026. (XI. 26.) Korm. határozat: 2,1 milliárd Ft-os országos támogatási program az állatvédelmi civil ellátórendszernek; programidézet: „Állatvédelmi alapot hozunk létre a civil szervezetek kiemelt támogatására.” Az 516–518/2026. Korm. rendeletek csak elnevezéseket igazítanak, ezért nem számítanak előrelépésnek.
+- **58. Rezsicsökkentés** (↗️) – 1401/2026. (XII. 2.) Korm. határozat: mintegy 281 milliárd Ft a rezsivédelem IV. negyedévi és a januári rezsistop ellentételezésére; programidézet: „Megtartjuk és szociális alapon kiterjesztjük a rezsicsökkentést.” A szociális alapú kiterjesztés még nem látszik.
+
+Bővített tételek (státuszváltozás nélkül):
+- **3. Gyanús kifizetések** – feljelentések a Magyar Posta átvilágítása (a kormány szerint több mint 34 Mrd Ft), az RRF-es egészségügyi közbeszerzések és a volt agrárminiszter megbízottjai ügyében (kormany.hu, nov. 27., dec. 1.);
+- **21. Oktatás** – benyújtott oktatási törvénycsomag, általános vita december 2-án;
+- **23. Rendvédelem** – 1390/2026. (XI. 26.) Korm. határozat: 17,29 Mrd Ft többletforrás a rendvédelmi szervek működésére;
+- **31. SZJA** – a kormány november 27-i közleménye szerint az adójóváírás a havi 694 ezer Ft alatt keresőknek jár.
+
+Státuszok: ✅ 8, ↗️ 17 (+2), 🔄 8, 🟦 16, ⏳ 5, ⚠️ 4, ❌ 0.
+
 ## 2026-12-03 – napi ellenőrzés: Alkotmánybírósági döntés az állami vagyonról szóló törvényről, kormányülés-összefoglalók
 
 Státuszváltozás nincs.
