@@ -11,7 +11,7 @@ Nyilvános, forrásolt és folyamatosan frissíthető mérleg a 2026-ban hivatal
 
 A repository diffelhető, nyílt formátumban is tartalmazza az aktuális adatokat:
 
-- [`data/TISZA_merleg.csv`](data/TISZA_merleg.csv) – a teljes, **56 tételes mérleg**
+- [`data/TISZA_merleg.csv`](data/TISZA_merleg.csv) – a teljes, **58 tételes mérleg**
 - [`data/Osszefoglalo.csv`](data/Osszefoglalo.csv) – státuszok, jelentésük és tételszámuk
 - [`data/Forrasjegyzek.csv`](data/Forrasjegyzek.csv) – kiemelt forrásjegyzék
 
@@ -43,7 +43,7 @@ Az aktuális darabszámokkal (a [`data/Osszefoglalo.csv`](data/Osszefoglalo.csv)
 | Jelölés | Jelentés | Darab |
 |---|---|---|
 | ✅ **Eredmény** | Kézzelfoghatóan megvalósult intézkedés vagy eredmény | 8 |
-| ↗️ **Előrelépés** | Konkrét lépés történt | 15 |
+| ↗️ **Előrelépés** | Konkrét lépés történt | 17 |
 | 🔄 **Folyamatban** | Elindult, de még nem lezárt | 8 |
 | 🟦 **2027-re bejelentve** | Konkrét intézkedést / összeget bejelentettek, de még nem hatályos | 16 |
 | ⏳ **Nyitott** | Van programvállalás, de még nincs elég konkrét végrehajtási információ | 5 |
