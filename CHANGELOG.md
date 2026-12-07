@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07 – napi ellenőrzés: a 2012-es kormányülések összefoglalói
+
+Státuszváltozás nincs.
+
+- **51. Kormányülések és titkos döntések nyilvánossága** – a kormány december 5-én a nemzetbiztonsági átvilágítás után közzétette a 2012-es kormányülések összefoglalóit a kormany.hu-n (január–december); a 2013 utáni évekéi még nem jelentek meg. Új forrás: kormany.hu, Telex. 🔄 marad, mert a 2010–2026 közötti időszak nagyobb része még hátravan.
+
 ## 2026-12-06 – napi ellenőrzés: kórházüzemeltetési kormányhatározat, az állami vagyonról szóló törvény újrabenyújtásának bejelentése
 
 Státuszváltozás nincs.
