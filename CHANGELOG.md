@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-07 – új tétel: 59. Alkotmányozás
+
+58 → **59 tétel**.
+
+- **59. Alkotmányozás** (↗️, határidő: nincs megadva) – programidézet (a program 120. oldala): „Felülvizsgáljuk a sarkalatos törvények rendszerét, és széles körű társadalmi párbeszéd alapján a nemzetet újraegyesítő alkotmánytervezetet dolgozunk ki.” A kormány társadalmi párbeszédet indított az alkotmányozás menetéről szóló törvénytervezetről (vélemény 2027. január 15-ig az egyeztetes.kormany.hu oldalon); a tervezet szerint a szöveget a kormány dolgozza ki egy 40 tagú, tanácsadó Alkotmányozási Testület közreműködésével, az Országgyűlés fogadja el, és megerősítő népszavazás követi. Még semmi nincs elfogadva, ezért ↗️ és nem 🔄 vagy ✅. A sarkalatos törvények felülvizsgálatáról nem született döntés.
+
+Státuszok: ✅ 8, ↗️ 18 (+1), 🔄 8, 🟦 16, ⏳ 5, ⚠️ 4, ❌ 0.
+
+## 2026-12-07 – napi ellenőrzés: a 2012-es kormányülések összefoglalói
+
+Státuszváltozás nincs.
+
+- **51. Kormányülések és titkos döntések nyilvánossága** – a kormány december 5-én a nemzetbiztonsági átvilágítás után közzétette a 2012-es kormányülések összefoglalóit a kormany.hu-n (január–december); a 2013 utáni évekéi még nem jelentek meg. Új forrás: kormany.hu, Telex. 🔄 marad, mert a 2010–2026 közötti időszak nagyobb része még hátravan.
+
+## 2026-12-06 – napi ellenőrzés: kórházüzemeltetési kormányhatározat, az állami vagyonról szóló törvény újrabenyújtásának bejelentése
+
+Státuszváltozás nincs.
+
+- **2. KEKVA-k és kiszervezett állami vagyon** – az Alkotmánybíróság december 3-i döntése után Magyar Péter a december 4-i kormányzati sajtótájékoztatón bejelentette, hogy szigorításokkal kiegészített, módosított törvényjavaslatot nyújtanak be; benyújtás december 6-ig nem történt. Új forrás: Infostart. ↗️ marad.
+- **16. Egészségügyi reform** – az 1400/2026. (XII. 2.) Korm. határozat elindítja az OKFŐ fenntartásában lévő, aktív fekvőbeteg-ellátást nyújtó állami kórházak ingatlanüzemeltetésének átalakítását (új közbeszerzések előkészítése, hosszú távú irányítási és finanszírozási rendszer kidolgozása 2026. december 31-ig); azonnali szolgáltatóváltást nem rendel el. Új forrás: NJT, Index. 🔄 marad.
+
 ## 2026-12-03 – kormany.hu és Magyar Közlöny (178–185. szám) átnézése: két új tétel
 
 56 → **58 tétel**. A Magyar Közlöny november 24. utáni számaiban 11 törvény jelent meg (2026. évi LXXIV–LXXXIV.); közülük a programvállaláshoz kötődőket (LXXIV–LXXVIII.) a mérleg már követi. A többi hat (vállalati adózás, egyéb adótörvények – köztük a reklámadó –, mezőgazdasági kockázatkezelés, az árrésstop kivezetése, a gazdasági és az agrárkamarai törvény) témájához a programban nincs vállalás, ezért nem kerültek be.

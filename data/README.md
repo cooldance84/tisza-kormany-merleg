@@ -2,12 +2,12 @@
 
 A könyvtár a TISZA-kormány mérleg aktuális, géppel is könnyen feldolgozható CSV-változatait tartalmazza.
 
-- **TISZA_merleg.csv** – a teljes mérleg, 58 tétellel
+- **TISZA_merleg.csv** – a teljes mérleg, 59 tétellel
 - **Osszefoglalo.csv** – státuszok, jelentésük és tételszámuk
 - **Forrasjegyzek.csv** – kiemelt források
 - **TISZA_kormany_merleg.xlsx** – ugyanez Excel-munkafüzetként (plusz *Projekt* munkalap)
 
-**Állapot:** első snapshot 2026-10-19, frissítések 2026-11-02, 2026-11-24, 2026-11-27, 2026-12-01 és 2026-12-03. Tételenként az `Utolsó ellenőrzés` oszlop mutatja, mikor vetették össze utoljára a forrásokkal; a változások a [`CHANGELOG.md`](../CHANGELOG.md)-ben vannak.
+**Állapot:** első snapshot 2026-10-19, frissítések 2026-11-02, 2026-11-24, 2026-11-27, 2026-12-01, 2026-12-03, 2026-12-06 és 2026-12-07. Tételenként az `Utolsó ellenőrzés` oszlop mutatja, mikor vetették össze utoljára a forrásokkal; a változások a [`CHANGELOG.md`](../CHANGELOG.md)-ben vannak.
 
 A sorokban szereplő státuszok az adott snapshot időpontjának állapotát mutatják. Egy későbbi bejelentés, jogszabály vagy végrehajtási adat a státuszt megváltoztathatja.
 
