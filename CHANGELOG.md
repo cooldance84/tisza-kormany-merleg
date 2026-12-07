@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07 – új tétel: 59. Alkotmányozás
+
+58 → **59 tétel**.
+
+- **59. Alkotmányozás** (↗️, határidő: nincs megadva) – programidézet (a program 120. oldala): „Felülvizsgáljuk a sarkalatos törvények rendszerét, és széles körű társadalmi párbeszéd alapján a nemzetet újraegyesítő alkotmánytervezetet dolgozunk ki.” A kormány társadalmi párbeszédet indított az alkotmányozás menetéről szóló törvénytervezetről (vélemény 2027. január 15-ig az egyeztetes.kormany.hu oldalon); a tervezet szerint a szöveget a kormány dolgozza ki egy 40 tagú, tanácsadó Alkotmányozási Testület közreműködésével, az Országgyűlés fogadja el, és megerősítő népszavazás követi. Még semmi nincs elfogadva, ezért ↗️ és nem 🔄 vagy ✅. A sarkalatos törvények felülvizsgálatáról nem született döntés.
+
+Státuszok: ✅ 8, ↗️ 18 (+1), 🔄 8, 🟦 16, ⏳ 5, ⚠️ 4, ❌ 0.
+
 ## 2026-12-07 – napi ellenőrzés: a 2012-es kormányülések összefoglalói
 
 Státuszváltozás nincs.
