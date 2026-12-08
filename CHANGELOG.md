@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-08 – napi ellenőrzés: az állami vagyonról szóló törvény javított változata, a 2027-es költségvetés összegző módosítója
+
+Státuszváltozás nincs.
+
+- **2. KEKVA-k és kiszervezett állami vagyon** – december 8-án megjelent az Alkotmánybíróság által kifogásolt törvény javított változata: a szabályokat azokra a zártkörű befektetési alapokra szűkíti, amelyekben az állam többségi tulajdonos; a Törvényalkotási Bizottság aznap tárgyalta. Új forrás: Telex, 444. ↗️ marad, mert még nincs elfogadva.
+- **18. Költségvetés állapota** – az Országgyűlés december 7-én elfogadta a 2027-es költségvetési törvényjavaslat összegző módosító javaslatát (127 igen, 51 nem): a bevételi és a kiadási főösszeg egyaránt kb. 108 milliárd Ft-tal nő, a tervezett hiány (5102 milliárd Ft) nem változik, az általános tartalék 398 milliárd Ft fölé emelkedik. A zárószavazás december 13-án vagy 14-én várható. Új forrás: Portfolio, Index. 🔄 marad.
+
 ## 2026-12-07 – új tétel: 59. Alkotmányozás
 
 58 → **59 tétel**.
