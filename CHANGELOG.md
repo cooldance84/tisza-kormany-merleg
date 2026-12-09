@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-09 – napi ellenőrzés: közmédia-vezérigazgatói döntések, új kata bejelentkezések
+
+Státuszváltozás nincs.
+
+- **19. Közmédia** – kiegészítés: a Független Közmédia Testület november 20-án Kert Attilát választotta a Magyar Rádió és Televízió Nonprofit Zrt. vezérigazgatójává; az MTI vezérigazgatói pályázatán hat érvényes pályázót december 9-én meghallgatott, döntés még nincs. Új forrás: Telex, Infostart. 🔄 marad.
+- **41. KATA** – a NAV közlése szerint december 1. és 7. között 2030 vállalkozó jelentkezett be az új katába 2027. januártól (a januári váltáshoz december 31-ig kell jelezni). Új forrás: Infostart. 🟦 marad, mert a törvény 2027. január 1-jén lép hatályba.
+
 ## 2026-12-08 – napi ellenőrzés: az állami vagyonról szóló törvény javított változata, a 2027-es költségvetés összegző módosítója
 
 Státuszváltozás nincs.
