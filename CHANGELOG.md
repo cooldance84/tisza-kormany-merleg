@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-10 – napi ellenőrzés: a Költségvetési Tanács véleménye, az MTI új vezérigazgatója
+
+Státuszváltozás nincs.
+
+- **18. Költségvetés állapota** – a Költségvetési Tanács december 9-én egyhangúlag elfogadott véleménye szerint a 2027-es egységes költségvetési törvényjavaslatban a parlamenti módosítások nem változtatják meg a tervezett hiányt, és az államadósság csökkenésére vonatkozó alaptörvényi előírás teljesül; a kockázatok miatt szigorú végrehajtási kontrollt tart szükségesnek. Új forrás: Költségvetési Tanács (parlament.hu), 444. 🔄 marad, mert a zárószavazás még hátravan.
+- **19. Közmédia** – a Független Közmédia Testület december 9-én Dudás Gergely újságírót, az Index volt főszerkesztőjét választotta az MTI Nonprofit Zrt. vezérigazgatójává; a „még nem döntött” mondat kikerült. Új forrás: Telex, 444. 🔄 marad, mert az FKT tagjainak pótlása még nem történt meg.
+
 ## 2026-12-09 – napi ellenőrzés: közmédia-vezérigazgatói döntések, új kata bejelentkezések
 
 Státuszváltozás nincs.
