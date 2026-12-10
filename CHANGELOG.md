@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-10 – napi ellenőrzés: a Költségvetési Tanács véleménye, az MTI új vezérigazgatója
+
+Státuszváltozás nincs.
+
+- **18. Költségvetés állapota** – a Költségvetési Tanács december 9-én egyhangúlag elfogadott véleménye szerint a 2027-es egységes költségvetési törvényjavaslatban a parlamenti módosítások nem változtatják meg a tervezett hiányt, és az államadósság csökkenésére vonatkozó alaptörvényi előírás teljesül; a kockázatok miatt szigorú végrehajtási kontrollt tart szükségesnek. Új forrás: Költségvetési Tanács (parlament.hu), 444. 🔄 marad, mert a zárószavazás még hátravan.
+- **19. Közmédia** – a Független Közmédia Testület december 9-én Dudás Gergely újságírót, az Index volt főszerkesztőjét választotta az MTI Nonprofit Zrt. vezérigazgatójává; a „még nem döntött” mondat kikerült. Új forrás: Telex, 444. 🔄 marad, mert az FKT tagjainak pótlása még nem történt meg.
+
+## 2026-12-09 – napi ellenőrzés: közmédia-vezérigazgatói döntések, új kata bejelentkezések
+
+Státuszváltozás nincs.
+
+- **19. Közmédia** – kiegészítés: a Független Közmédia Testület november 20-án Kert Attilát választotta a Magyar Rádió és Televízió Nonprofit Zrt. vezérigazgatójává; az MTI vezérigazgatói pályázatán hat érvényes pályázót december 9-én meghallgatott, döntés még nincs. Új forrás: Telex, Infostart. 🔄 marad.
+- **41. KATA** – a NAV közlése szerint december 1. és 7. között 2030 vállalkozó jelentkezett be az új katába 2027. januártól (a januári váltáshoz december 31-ig kell jelezni). Új forrás: Infostart. 🟦 marad, mert a törvény 2027. január 1-jén lép hatályba.
+
+## 2026-12-08 – napi ellenőrzés: az állami vagyonról szóló törvény javított változata, a 2027-es költségvetés összegző módosítója
+
+Státuszváltozás nincs.
+
+- **2. KEKVA-k és kiszervezett állami vagyon** – december 8-án megjelent az Alkotmánybíróság által kifogásolt törvény javított változata: a szabályokat azokra a zártkörű befektetési alapokra szűkíti, amelyekben az állam többségi tulajdonos; a Törvényalkotási Bizottság aznap tárgyalta. Új forrás: Telex, 444. ↗️ marad, mert még nincs elfogadva.
+- **18. Költségvetés állapota** – az Országgyűlés december 7-én elfogadta a 2027-es költségvetési törvényjavaslat összegző módosító javaslatát (127 igen, 51 nem): a bevételi és a kiadási főösszeg egyaránt kb. 108 milliárd Ft-tal nő, a tervezett hiány (5102 milliárd Ft) nem változik, az általános tartalék 398 milliárd Ft fölé emelkedik. A zárószavazás december 13-án vagy 14-én várható. Új forrás: Portfolio, Index. 🔄 marad.
+
 ## 2026-12-07 – új tétel: 59. Alkotmányozás
 
 58 → **59 tétel**.
