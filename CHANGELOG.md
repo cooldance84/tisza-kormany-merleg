@@ -1,11 +1,14 @@
 # Changelog
 
-## 2026-12-12 – napi ellenőrzés: kórházi adósságrendezés és egészségügyi stratégia, a közmédia finanszírozásáról szóló törvény
+## 2026-12-12 – napi ellenőrzés: kórházi adósságrendezés és egészségügyi stratégia, a közmédia finanszírozásáról szóló törvény, az Alkotmányvédelmi Hivatal átvilágítási jelentése
 
 Státuszváltozás nincs.
 
 - **16. Egészségügyi reform** – a 731/2026. (XII. 10.) Korm. rendelet egyszeri működési támogatással rendezi a közfinanszírozott járó- és fekvőbeteg-szakellátók 2026. október 31-én fennálló lejárt tartozásait (a sajtó szerint 112 milliárd Ft), december 11-én hatályba lépett; december 11-én a kormány bemutatta a 2026–2034-es egészségügyi stratégiát. Új forrás: NJT, Telex, 444, HVG. 🔄 marad, mert a stratégia bejelentés, a reform végrehajtása még hátravan.
 - **19. Közmédia** – december 11-én kihirdették a 2026. évi LXXXV. törvényt (elfogadva december 7-én): a közmédia költségvetését három évre, külön törvény állapítja meg (először 2027. október 15-ig a 2028–2030-as évekre), a közszolgálati hozzájárulást inflációs korrekció védi, az FKT elnöke évente beszámol az Országgyűlésnek. Új forrás: Magyar Közlöny 2026/193. (az NJT-n a törvény még nem érhető el). 🔄 marad, mert az FKT tagjainak pótlása még nem történt meg.
+- **18. Költségvetés állapota** – a Házbizottság december 10-i döntése szerint a 2027-es költségvetésről december 14-én szavaz az Országgyűlés. Új forrás: Világgazdaság. 🔄 marad.
+- **25. Orosz befolyás feltárása / korábbi titkosszolgálati ügyek** – az Országgyűlés Nemzetbiztonsági Bizottsága december 10-én nyilvánosságra hozta az Alkotmányvédelmi Hivatal 2022–2026-os működésének elsődleges átvilágításáról szóló jelentést: indokolatlan megfigyelések (ellenzéki politikusok, köztük Magyar Péter, tüntetésszervezők, influenszerek), három bűncselekménytípus gyanúja. Orosz választási befolyásolásra a jelentés a miniszterelnök szerint nem utal; a részletes átvilágítás és a többi szolgálat vizsgálata folyik. Új forrás: parlament.hu (jelentés), Telex (2), 444. ↗️ marad, mert a vizsgálat nem lezárt, és a nem szövetségesi befolyásról szóló átfogó jelentés még nem készült el.
+
 ## 2026-12-10 – napi ellenőrzés: a Költségvetési Tanács véleménye, az MTI új vezérigazgatója
 
 Státuszváltozás nincs.
