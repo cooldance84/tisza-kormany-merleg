@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-18 – napi ellenőrzés: a 2027-es költségvetés elfogadása, az állami vagyonról szóló törvény újbóli elfogadása, az RRF-átutalás várható időpontja
+
+Státuszváltozás nincs.
+
+- **1. EU-pénzek** – az Európai Bizottság december 16-i budapesti tájékoztatása szerint a helyreállítási kifizetés átutalása néhány napon belül indul; Magyar Péter december 17-én azt mondta, a mintegy 10 milliárd euró (kb. 3700 milliárd Ft) december 23-án érkezik. Új forrás: Economx, Index. 🔄 marad, mert az átutalás még nem történt meg.
+- **2. KEKVA-k és kiszervezett állami vagyon** – az Országgyűlés december 16-án az Alkotmánybíróság által kifogásolt pontok orvoslásával újra elfogadta az állami vagyon és finanszírozás védelméről szóló törvényt (138 igen, 47 nem, 6 tartózkodás). Új forrás: HVG. ↗️ marad, mert az aláírás és a kihirdetés még hátravan.
+- **10. Magántőkealapok** – utalás a 2. tételnél leírt újbóli elfogadásra. Új forrás: HVG. ↗️ marad.
+- **18. Költségvetés állapota** – az Országgyűlés december 14-én elfogadta a 2027-es központi költségvetésről szóló törvényt (137 igen, 48 nem) és a megalapozó törvényt: kiadási főösszeg 47 695 milliárd Ft, bevételi főösszeg 42 592 milliárd Ft, hiány 5102 milliárd Ft (a GDP 4,9%-a). Új forrás: Telex, 444, Infostart. 🔄 marad, mert a kihirdetés még nem történt meg, és a program 2030-ra vállalt 3% alatti hiánya továbbra is távoli. A költségvetéshez kötődő 🟦 tételek (15, 22, 23, 33, 34, 37–39, 43–45, 55) a kihirdetés után kerülnek frissítésre.
 ## 2026-12-12 – napi ellenőrzés: kórházi adósságrendezés és egészségügyi stratégia, a közmédia finanszírozásáról szóló törvény, az Alkotmányvédelmi Hivatal átvilágítási jelentése
 
 Státuszváltozás nincs.
