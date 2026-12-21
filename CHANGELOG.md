@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21 – napi ellenőrzés: kihirdették az állami vagyonról szóló törvényt, az Alkotmánybíróság döntése a sport-összeférhetetlenségi törvényről
+
+Státuszváltozás nincs.
+
+- **2. KEKVA-k és kiszervezett állami vagyon** – Baka András aláírta a december 16-án újra elfogadott törvényt, amelyet 2026. évi LXXXVII. törvényként december 21-én kihirdettek (Magyar Közlöny 199. szám). Nagyobb része december 22-én lép hatályba, az állami többségű befektetési alapok kezelésének átruházásáról szóló alcím 2027. január 1-jén. Az állami többségű zártkörű alapoknál a jegyek több mint 50%-ának tulajdonosai kezdeményezhetik a kezelőcserét, a leváltott kezelő 2–6 havi díjnak megfelelő kompenzációt kap. Új forrás: Magyar Közlöny (az NJT-n a törvény még nem érhető el), Portfolio. ↗️ marad, mert az állami vagyon feletti kontroll tényleges visszaszerzése még hátravan.
+- **10. Magántőkealapok** – utalás a kihirdetésre (lásd 2. tétel). Új forrás: Magyar Közlöny. ↗️ marad.
+- **48. Sport és politika összeférhetetlensége** – az Alkotmánybíróság december 21-én (I/3115/2026.) részben alaptörvény-ellenesnek mondta ki a törvényt. A már megszűnt politikai tisztség alapján előírt összeférhetetlenség visszamenőleges hatálya sérti a jogbiztonságot és az egyesülési szabadságot. A négyéves várakozási időre vonatkozó indítványt elutasította. Új forrás: AB-határozat és -közlemény, HVG, Portfolio. ↗️ marad, mert a törvény nem hirdethető ki, az Országgyűlésnek újra kell tárgyalnia.
+
 ## 2026-12-18 – napi ellenőrzés: a 2027-es költségvetés elfogadása, az állami vagyonról szóló törvény újbóli elfogadása, az RRF-átutalás várható időpontja
 
 Státuszváltozás nincs.
