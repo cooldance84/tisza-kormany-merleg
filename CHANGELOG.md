@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-24 – helyesbítés: a kohéziós források nagyobb része már októberben megnyílt (1. tétel)
+
+Státuszváltozás nincs.
+
+- **1. EU-pénzek** – helyesbítés: a korábbi szöveg a teljes, mintegy 6,4 milliárd eurós kohéziós keret felszabadítását hátralévőként írta le. Valójában az EU Tanácsa október 13-án feloldotta a felfüggesztést, így 4,2 milliárd euró már lehívható (projektek elszámolása alapján, 2030-ig); mintegy 2,2 milliárd euró (a Portfolio szerint a gyermekvédelmi törvény miatt visszatartott résszel együtt 2,6 milliárd) még zárolt. Bekerült a helyreállítási pénz felhasználása is: tőkeemelés az MFB-ben és az új állami vasútijármű-társaságban, villamosenergia-hálózati program. Új forrás: EUR-Lex, Európai Bizottság, Önkormányzati Klub, Pénzcentrum, Portfolio, kormany.hu, Forbes, mfor, Telex. 🔄 marad, mert a források egy része még zárolt, és a felhasználás nagyobb része hátravan.
+
 ## 2026-12-24 – megérkezett az RRF-kifizetés, kihirdették a 2027-es költségvetést, a 24. tétel év végi felülvizsgálata
 
 Státuszváltozás nincs.
