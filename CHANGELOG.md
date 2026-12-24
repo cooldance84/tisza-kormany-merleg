@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-24 – megérkezett az RRF-kifizetés, kihirdették a 2027-es költségvetést, a 24. tétel év végi felülvizsgálata
+
+Státuszváltozás nincs.
+
+- **1. EU-pénzek** – az Európai Bizottság december 23-án 9,08 milliárd eurót (kb. 3360 milliárd Ft) átutalt; a 10 milliárdhoz képest a különbség a korábban kifizetett, mintegy 0,92 milliárd eurós előfinanszírozás levonása és a részben teljesített mérföldkő miatti visszatartás. Új forrás: Index, Világgazdaság, Debrecen Sun, GSM Global. 🔄 marad, mert a kohéziós források (mintegy 6,4 milliárd euró) felszabadítása és a célzott felhasználás még hátravan.
+- **18. Költségvetés állapota** – december 23-án kihirdették a 2026. évi XC. (költségvetési) és LXXXIX. (megalapozó) törvényt (Magyar Közlöny 201. szám). 🔄 marad, mert a program a 3% alatti hiányt 2030-ra vállalta.
+- **15., 23., 33., 34., 39., 43., 44., 45.** – a „nem fogadták el” mondat helyére a kihirdetett törvény adatai kerültek: egészségügyi szakdolgozók, rendvédelem és NOKS bruttó +15%, közművelődés +10%, rendvédelmi illetményalap 38 650 → 42 515 Ft, nyugdíjas kártyaprogram 76 milliárd Ft (októberben 90 milliárdot ismertettek), ápolási díj alapösszege 51 760 → 77 640 Ft, egészségügy +510 milliárd Ft, egyetemi tanári garantált illetmény 554 400 → 720 700 Ft. 🟦 marad, mert a törvény 2027. január 1-jén lép hatályba.
+- **22. Pedagógusbérek** – a törvény preambuluma a bérrendezés folytatását említi, mérték és időpont nélkül. ⏳ marad.
+- **37. GYES / GYET** – sem a költségvetési, sem a megalapozó törvény nem rendelkezik emelésről. ⏳ marad.
+- **38. Szociális ágazati bérek** – a törvény szerint bruttó +15%, ami elmarad a vállalt azonnali 25%-tól. ⚠️ marad.
+- **55. Önkormányzati hatáskörök és források** – a kihirdetett összegek (szolidaritási hozzájárulás 335,7 milliárd Ft, helyi közösségi közlekedés 10 milliárd Ft); a megalapozó törvény 2027. április 1-jétől a budapesti parkolást a kerületektől a fővároshoz helyezi. ↗️ marad.
+- **24. Nemzeti megbékélés** – előrehozott év végi felülvizsgálat: újabb gesztusok (november 25-i és december 21-i beszéd), de önálló program vagy intézmény nincs. ⏳ marad; ❌ legkorábban 2027. május 12-én lehet.
+
 ## 2026-12-21 – napi ellenőrzés: kihirdették az állami vagyonról szóló törvényt, az Alkotmánybíróság döntése a sport-összeférhetetlenségi törvényről
 
 Státuszváltozás nincs.
