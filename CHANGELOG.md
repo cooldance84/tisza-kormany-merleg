@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 – a README címe a teljes ciklust jelöli
+
+- A cím „TISZA-kormány mérleg – 2026” helyett „TISZA-kormány mérleg – 2026–2030”, mert a tételeket a teljes kormányzati ciklusra mérjük. Adat- és státuszváltozás nincs; a repó neve, a fájlnevek és a hivatkozások nem változnak.
+
 ## 2026-12-24 – helyesbítés: a kohéziós források nagyobb része már októberben megnyílt (1. tétel)
 
 Státuszváltozás nincs.
