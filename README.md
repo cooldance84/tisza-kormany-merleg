@@ -1,4 +1,4 @@
-# TISZA-kormány mérleg – 2026
+# TISZA-kormány mérleg – 2026–2030
 
 Nyilvános, forrásolt és folyamatosan frissíthető mérleg a 2026-ban hivatalba lépett TISZA-kormány programvállalásairól, intézkedéseiről, bejelentéseiről és hiányosságairól.
 
