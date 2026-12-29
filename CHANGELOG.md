@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-29 – heti ellenőrzés: szakdolgozói bértábla, 2027-es minimálbér, oktatási törvénycsomag, év végi rendeletek
+
+Státuszváltozás nincs.
+
+- **9. Vagyonnyilatkozatok** – a NAV az első havi statisztikát 2027. február 10-én teszi közzé. ↗️ marad, eredmény még nincs.
+- **11. Elszámoltatás** – a december 28-i sajtóösszesítések alapján bekerült a Volánbusz- és az MNB-ügyek állása (Seszták Miklós, Matolcsy György). Vádemelésről nem találtunk hírt, ⚠️ marad.
+- **15. Egészségügyi bérek** – december 28-án kihirdették a 2026. évi CVI. törvényt az új szakdolgozói bértáblával (bruttó 400 ezer – 1,2 millió Ft). 🟦 marad, mert 2027. január 1-jén lép hatályba.
+- **19. Közmédia** – pótlás: a Híradó augusztus 20-án visszatért az M1-re; új: a 2026. évi XCVI. törvény a közmédia 2027-es költségvetéséről. 🔄 marad.
+- **21. Oktatás** – az Országgyűlés december 22-én elfogadta az oktatási törvénycsomagot; a „még nincs elfogadva” fordulat kikerült. Kihirdetését december 28-ig nem találtuk, 🔄 marad.
+- **22. Pedagógusbérek** – rendelettervezet legalább 5,5%-os emelésről 2027. január 1-jétől. ⏳ marad, mert a rendeletet még nem hirdették ki.
+- **31. SZJA / alacsony keresetűek** – a 818/2026. (XII. 28.) Korm. rendelet szerinti 347 000 Ft-os minimálbér alapján az adójóváírás kifutási határa 694 000 Ft; ezzel a források közti eltérés (680, illetve 694 ezer Ft) tisztázódott. 🟦 marad.
+- **32. Minimálnyugdíj / kisnyugdíjak** – a 761/2026. (XII. 23.) Korm. rendelet szerinti általános, 3%-os januári emelés. 🟦 marad.
+- **33. Nyugdíjas SZÉP-kártya** – pótlás: az 1376/2026. (XI. 18.) Korm. határozat szerinti ütemezés (első részlet 2027. október 31-ig). 🟦 marad.
+- **43. NOKS / technikai dolgozók bére** – rendelettervezet a segítők 15%-os emeléséről. 🟦 marad.
+- **49. Európai Ügyészség** – kihirdették a hazai működéshez szükséges 2026. évi XCIII. törvényt. ✅ marad, a tényleges működés még hátravan.
+- **52. Gyermekvédelmi vizsgálóbizottság** – kapcsolódó intézkedés: jóvátételi szolgáltatás (760/2026. (XII. 23.) Korm. rendelet). ↗️ marad, jelentés még nincs.
+- **53. MNB-alapítványok iratai** – Matolcsy György bizottsági meghallgatása, a bizottság december 31-i jelentési határideje és az MNB-törvény módosítása (2026. évi XCIV. törvény). ⏳ marad, mert az iratok nem nyilvánosak.
+- **55. Önkormányzati hatáskörök és források** – a 2026-os iparűzésiadó-többlet utáni befizetés szabályai (2026. évi XCI. törvény). ↗️ marad.
+- **57. Állatvédelem** – 2027. január 1-jétől az Országos Élőkörnyezet-felügyeleti Főhatóság lesz az országos állatvédelmi hatóság (2026. évi CXII. törvény, 790/2026. (XII. 28.) Korm. rendelet). ↗️ marad.
 ## 2026-12-24 – a README címe a teljes ciklust jelöli
 
 - A cím „TISZA-kormány mérleg – 2026” helyett „TISZA-kormány mérleg – 2026–2030”, mert a tételeket a teljes kormányzati ciklusra mérjük. Adat- és státuszváltozás nincs; a repó neve, a fájlnevek és a hivatkozások nem változnak.
